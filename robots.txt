@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://stairs.caddrawingdownload.com/sitemap.xml

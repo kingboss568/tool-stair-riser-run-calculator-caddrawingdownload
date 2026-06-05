@@ -3,59 +3,71 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Tool | Stair Riser Run Calculator</title>
-  <meta name="description" content="Full working tool with copy, save, and JSON export actions.">
+  <title>Stair Riser Run Calculator Tool | Stair Riser Run Calculator</title>
+  <meta name="description" content="Run the Stair Riser Run Calculator workflow with browser-side inputs, copy output, local save, and JSON export.">
   <link rel="canonical" href="https://stairs.caddrawingdownload.com/tool/">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta property="og:title" content="Stair Riser Run Calculator Tool | Stair Riser Run Calculator">
+  <meta property="og:description" content="Run the Stair Riser Run Calculator workflow with browser-side inputs, copy output, local save, and JSON export.">
+  <meta property="og:url" content="https://stairs.caddrawingdownload.com/tool/">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://stairs.caddrawingdownload.com/assets/visual.png">
+  <meta name="twitter:card" content="summary_large_image">
   <meta name="google-adsense-account" content="ca-pub-0268893833921284">
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-0268893833921284" crossorigin="anonymous"></script>
+  <link rel="preload" as="image" href="../assets/visual.png">
   <link rel="stylesheet" href="../styles.css">
+  <script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebPage","name":"Stair Riser Run Calculator Tool","description":"Run the Stair Riser Run Calculator workflow with browser-side inputs, copy output, local save, and JSON export.","url":"https://stairs.caddrawingdownload.com/tool/","applicationCategory":"BusinessApplication","isPartOf":{"@type":"WebSite","name":"Stair Riser Run Calculator","url":"https://stairs.caddrawingdownload.com/"}},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Stair Riser Run Calculator","item":"https://stairs.caddrawingdownload.com/"},{"@type":"ListItem","position":2,"name":"Stair Riser Run Calculator Tool","item":"https://stairs.caddrawingdownload.com/tool/"}]}]</script>
 </head>
-<body style="--bg:#f5f4ef;--panel:#fffdf8;--ink:#232827;--accent:#3b745f;--accent-2:#b57931;--line:#d2d4cb">
+<body style="--bg:#f5f3ef;--panel:#fffdfa;--ink:#20272b;--muted:#687078;--accent:#3d6572;--accent-2:#aa6742;--line:#d5d2cc;--dark:#172229" data-archetype="cad" data-layout="split">
   <header class="topbar">
-    <a class="brand" href="../"><span class="brand-mark">ST</span><span>caddrawingdownload.com</span></a>
-    <nav class="nav" aria-label="Primary">
-      <a href="../tool/">Tool</a>
-      <a href="../templates/">Templates</a>
-      <a href="../workspace/">Workspace</a>
-      <a href="../plans/">Plans</a>
-    </nav>
+    <a class="brand" href="../"><span class="brand-mark">SR</span><span>stairs.caddrawingdownload.com</span></a>
+    <nav class="nav" aria-label="Primary"><a href="../tool/">Tool</a><a href="../guides/">Guides</a><a href="../library/">Library</a><a href="../templates/">Templates</a><a href="../compare/">Compare</a></nav>
   </header>
   <main>
-    <section class="app-grid"><nav class="side-nav" aria-label="App sections"><a href="../" >Dashboard</a><a href="../tool/" aria-current="page">Tool</a><a href="../workspace/" >Workspace</a><a href="../templates/" >Templates</a><a href="../reports/" >Reports</a><a href="../library/" >Library</a><a href="../examples/" >Examples</a><a href="../checklists/" >Checklists</a><a href="../integrations/" >Integrations</a><a href="../settings/" >Settings</a><a href="../plans/" >Plans</a><a href="../faq/" >FAQ</a></nav><div class="workspace-main"><section class="hero-tool" id="tool">
+    <section class="hero hero-split">
+    <div class="hero-copy">
+      <p class="eyebrow">Working tool</p>
+      <h1>Stair Riser Run Calculator Tool</h1>
+      <p class="lede">Run the Stair Riser Run Calculator workflow with browser-side inputs, copy output, local save, and JSON export.</p>
+      <div class="action-row">
+        <a class="button" href="../tool/">Run the drawing workflow</a>
+        <a class="button secondary" href="../guides/">Read guides</a>
+      </div>
+      <div class="hero-stats">
+        <div><span>Pages</span><strong>121</strong></div>
+        <div><span>Family</span><strong>CAD Studio</strong></div>
+        <div><span>Export</span><strong>Copy / JSON</strong></div>
+      </div>
+    </div>
+    <figure class="visual-frame">
+      <img src="../assets/visual.png" alt="Stair Riser Run Calculator visual interface concept">
+    </figure>
+  </section><section class="tool-stage" id="tool">
     <div class="tool-panel">
-      <div class="panel-heading"><h2>Inputs</h2><span class="pill">34 / 85</span></div>
+      <div class="panel-heading"><span>Inputs</span><strong>calculator</strong></div>
       <div class="fields-grid" id="toolFields"></div>
     </div>
     <div class="result-panel">
       <div class="result-toolbar">
-        <h2>Result</h2>
+        <div><span class="eyebrow">Live output</span><h2>Result</h2></div>
         <div class="toolbar-row">
           <button class="button secondary" id="copyExport" type="button">Copy output</button>
-          <button class="button secondary" type="button" data-save-current>Save project</button>
-          <button class="button" type="button" data-download-current>Download JSON</button>
+          <button class="button secondary" type="button" data-save-current>Save</button>
+          <button class="button" type="button" data-download-current>Export JSON</button>
         </div>
       </div>
       <div id="toolResult"></div>
-      <div class="ad-unit" aria-label="Advertisement"><span>Advertisement</span></div>
     </div>
-  </section>
-  <section class="content-band">
-    <div class="section-heading"><h2>Use Cases</h2><p>Built for repeat workflows, not one-off thin content.</p></div>
-    <div class="example-grid" id="examples"></div>
-  </section>
-  <section class="content-band">
-    <div class="section-heading"><h2>Limits</h2><p>Every generated result needs professional review before publication or project issue.</p></div>
-    <ul class="checklist" id="limits"></ul>
-  </section>
-  <section class="content-band">
-    <div class="section-heading"><h2>FAQ</h2><p>Short support answers for the SaaS pilot.</p></div>
-    <div id="faq"></div>
-  </section></div></section>
-    
+  </section><aside class="ad-unit" aria-label="Advertisement">
+    <span>Advertisement</span>
+    <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-0268893833921284" data-ad-format="auto" data-full-width-responsive="true"></ins>
+  </aside>
   </main>
-  <footer class="footer"><span>Stair Riser Run Calculator for caddrawingdownload.com</span><a href="../privacy/">Privacy</a></footer>
-  <script>window.SITE_CONFIG = {"title":"Stair Riser Run Calculator","kind":"calculator","fields":[{"id":"floorHeight","label":"Floor height","type":"number","default":3200,"min":0,"step":"1","hint":""},{"id":"targetRiser","label":"Target riser","type":"number","default":170,"min":0,"step":"1","hint":""},{"id":"tread","label":"Tread depth","type":"number","default":280,"min":0,"step":"1","hint":""}],"data":{},"engine":{"outputs":[{"label":"Riser count","expr":"Math.ceil(floorHeight / targetRiser)","format":"integer"},{"label":"Actual riser","expr":"floorHeight / Math.ceil(floorHeight / targetRiser)","unit":"mm"},{"label":"Total run","expr":"(Math.ceil(floorHeight / targetRiser) - 1) * tread","unit":"mm"}],"rules":[{"if":"floorHeight / Math.ceil(floorHeight / targetRiser) > 180","text":"Actual riser is high. Recheck code limits and available run."}],"defaultAdvice":"The result is ready for a planning pass. Review unit assumptions before using it in a live job."},"examples":[{"title":"First working pass","body":"Stair Riser Run Calculator turns a loose input into a copy-ready output that can be reviewed, saved, or exported."},{"title":"Repeat workflow","body":"The browser workspace keeps saved projects local so repeat visitors can use the same tool without a backend login."},{"title":"Professional review","body":"Use the result as a structured starter, then confirm local rules, project standards, prices, and assumptions before final use."}],"faq":[{"q":"Is Stair Riser Run Calculator free to use?","a":"Yes. This pilot is a free browser-side SaaS utility with copy, save, and JSON export actions."},{"q":"Does it replace a licensed professional?","a":"No. It creates a useful first pass and checking structure; final decisions still need qualified review."},{"q":"Where are saved projects stored?","a":"Saved projects are kept in this browser's localStorage for the static pilot build."}],"limits":["Do not treat generated outputs as legal, code, engineering, tax, or safety certification.","No private credentials are required by this static site.","Ad placements stay outside primary action controls."]};</script>
+  <footer class="footer"><span>Stair Riser Run Calculator for caddrawingdownload.com</span><a href="../privacy/">Privacy</a><a href="../sitemap.xml">Sitemap</a></footer>
+  <script>window.SITE_CONFIG = {"title":"Stair Riser Run Calculator","kind":"calculator","fields":[{"id":"quantity","label":"Rooms","type":"number","default":74,"min":0,"step":"1","hint":""},{"id":"unitCost","label":"Unit cost","type":"number","default":8,"min":0,"step":"0.01","hint":"Use a planning number; verify current pricing."},{"id":"waste","label":"Waste or contingency percent","type":"number","default":15,"min":0,"step":"0.1","hint":"Allowance for uncertainty."},{"id":"mode","label":"Planning mode","type":"select","options":["Quick estimate","Review pass","Client draft","Internal QA"],"default":"Review pass","hint":""}],"data":{},"engine":{"outputs":[{"label":"Base total","expr":"quantity * unitCost","format":"money"},{"label":"Allowance","expr":"quantity * unitCost * waste / 100","format":"money"},{"label":"Recommended total","expr":"quantity * unitCost * (1 + waste / 100)","format":"money"}],"rules":[{"if":"waste < 5","text":"Allowance is tight. Add a review note before issuing this estimate."},{"if":"quantity > 100","text":"Large quantity detected. Split by room, floor, phase, or batch before final pricing."}],"defaultAdvice":"Stair Riser Run Calculator produced a planning result. Confirm units, prices, and assumptions before publishing."},"examples":[{"title":"Tool-first workflow","body":"Stair Riser Run Calculator opens with the working controls so visitors can act before reading long support content."},{"title":"Reference depth","body":"Each supporting page explains a specific cad studio decision, risk, or template pattern for search and repeat use."},{"title":"Review-ready export","body":"Outputs are structured for copy, JSON download, and human review rather than pretending to replace a professional."}],"faq":[{"q":"What is Stair Riser Run Calculator?","a":"Stair Riser Run Calculator is a browser-side SaaS utility with a working tool, reference pages, templates, and exportable notes."},{"q":"Where is data stored?","a":"The static build stores saved projects in this browser only. It does not require login credentials."},{"q":"Can this replace professional review?","a":"No. It creates a clear first pass and checklist, but final use still needs qualified review."}],"limits":["This static tool does not provide legal, engineering, safety, tax, or code certification.","AdSense is present, but primary controls stay visually separate from ad areas.","Outputs should be checked against current project standards, local rules, and live pricing."]};</script>
   <script src="../app.js"></script>
   <script src="../saas.js"></script>
+  <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
 </body>
 </html>
